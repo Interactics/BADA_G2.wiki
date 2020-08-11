@@ -19,7 +19,7 @@
 
 - git rebase
 - git cherry-pick
-- git reverty
+- git revert
 
 x. 오픈소스
 - pull request
